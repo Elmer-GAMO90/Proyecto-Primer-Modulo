@@ -102,9 +102,9 @@ public class Agencia {
         //Streams
         usuarios.values().forEach(System.out::println);
 
-        for (Usuario usuario : usuarios.values()){
-            System.out.println(usuario.getDni());
-        }
+        //for (Usuario usuario : usuarios.values()){
+            //System.out.println(usuario.getDni());
+        //}
     }
 
 
